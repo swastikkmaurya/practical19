@@ -1,6 +1,6 @@
 # practical19
 
-Aim : Real world visualization
+Aim :To study and implement Real-World and Interactive Visualizations using Python.
 
 1. Treemap (plotly.express.treemap)
 
